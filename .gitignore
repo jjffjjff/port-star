@@ -17,3 +17,4 @@ vite.config.ts.timestamp-*
 /.vscode/
 /.codegraph/
 /.playwright-mcp/
+.claude/
